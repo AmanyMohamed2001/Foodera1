@@ -11,6 +11,8 @@ import RestaurantDetails from './components/RestaurantDetails';
 import Footer from './components/Footer';
 import {CartProvider} from './components/CartContext';
 import Contact from './components/Contact';
+import { Analytics } from '@vercel/analytics/react';
+
 
 function App() {
   return (<>
@@ -27,6 +29,7 @@ function App() {
   </Routes>
   </CartProvider>
   <Footer/>
+  <Analytics />
   </>);
 }
 
