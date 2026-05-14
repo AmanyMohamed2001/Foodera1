@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CartProvider, useCart } from "./CartContext";
+import { useCart } from "./CartContext";
 import React from "react";
 
 

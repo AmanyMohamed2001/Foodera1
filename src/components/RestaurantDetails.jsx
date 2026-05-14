@@ -9,12 +9,9 @@ function RestaurantDetails(){
     const [relatedMenus, setRelatedMenus]=useState([]);
     const [sweet,setSweet]=useState([]);
     const [drinks,setDrinks]=useState([]);
-    const [loading,setLoading]=useState(true);
-    const [error, setError]=useState(null);
     
 
     useEffect(()=>{
-        setLoading(true);
         setData(null);
      fetch(`https://themealdb.com/api/json/v1/1/lookup.php?i=${id}`)
       .then(res => res.json())
@@ -32,10 +29,8 @@ function RestaurantDetails(){
          if(json&&json.meals) {
              setRelatedMenus(json.meals.slice(0, 4));
          }
-         setLoading(false);
      })
      .catch(err => console.log("Fetch error:", err));
-     setLoading(false);
     },[id]);
     useEffect(()=>{ 
         fetch(`https://www.themealdb.com/api/json/v1/1/filter.php?c=Dessert`)
