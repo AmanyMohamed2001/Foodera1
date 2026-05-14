@@ -1,4 +1,4 @@
-import {Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import React,{useEffect, useState} from "react";
 
 
@@ -25,7 +25,7 @@ useEffect(() => {
 
     const handleOnlyLetters = (e) => {
         const inputVal = e.target.value;
-        const cleanVal = inputVal.replace(/[0-9!@#$%^&*()_+={}\[\]:;"'<>,.?\/\\|`~-]/g, '');
+        const cleanVal = inputVal.replace(/[0-9!@#$%^&*()_+={}[\]:;"'<>,.?/\\|`~-]/g, '');
         setClientName(cleanVal);
     }
     const handleSubmit = (e) =>{

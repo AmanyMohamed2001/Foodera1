@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import './Navbar.css';
 import { Link } from 'react-router-dom';
-import { CartProvider, useCart} from "./CartContext";
+import { useCart} from "./CartContext";
 
 function FAQ() {
   const [sides, setSides] = useState([]);

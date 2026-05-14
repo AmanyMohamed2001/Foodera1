@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import './Home.css';
 import React from 'react';
-import About from './About';
 import { useState,useEffect } from 'react';
 import ExampleCarouselImage from './ExampleCarouselImage';
 
